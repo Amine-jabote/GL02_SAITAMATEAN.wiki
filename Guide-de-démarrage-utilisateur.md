@@ -6,22 +6,22 @@ secondaire à l’école en créant un outil d’évaluation des élèves à fou
   > commande : create_Vcard, il faut ensuite rentrer les informations de contact du professeur
 
 * définir un ensemble de questions et de les exporter
-  -> commande : create_exam <nom de l'examen>
+  > commande : create_exam <nom de l'examen>
  
 * choisir des questions parmi une large sélection dans la banque de questions
-  -> commande : selectQuestion <id de la question>
+  > commande : selectQuestion <id de la question>
 
 * rechercher, d’afficher et de sélectionner des questions
-  -> commande : search_question <id de la question>
+  > commande : search_question <id de la question>
 
 * faire des examens simulés, avec des rapports d’examen à la fin
-  ->commande : simulate <nom de l'examen>
+  >commande : simulate <nom de l'examen>
 
 * vérifier la qualité des données pour l’examen
-  ->commande : submit <nom de l'examen>
+  >commande : submit <nom de l'examen>
 
 * comparer différents profils d’examens avec un ou plusieurs fichiers différents de la banque de questions
-  ->commande : compare <nom de l'examen 1> <nom de l'examen 2>
+  >commande : compare <nom de l'examen 1> <nom de l'examen 2>
     Il est possible de mettre autant d'examens que nécessaire.
 
 Note : les arguments des commandes sont écris entre <>.
