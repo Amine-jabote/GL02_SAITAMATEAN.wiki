@@ -2,8 +2,8 @@ Ce logiciel a été développé pour le ministère de de l’éducation de la R�
 secondaire à l’école en créant un outil d’évaluation des élèves à fournir aux enseignements pour faciliter la gestion et la préparation de tests et examens en ligne.
 
 ## Grâce à ce logiciel, il est possible de : 
-* créer un fichier Vcard contenant les coordonnées de contact d'un professeur \n
-  -> commande : create_Vcard, il faut ensuite rentrer les informations de contact du professeur
+* créer un fichier Vcard contenant les coordonnées de contact d'un professeur 
+  > commande : create_Vcard, il faut ensuite rentrer les informations de contact du professeur
 
 * définir un ensemble de questions et de les exporter
   -> commande : create_exam <nom de l'examen>
