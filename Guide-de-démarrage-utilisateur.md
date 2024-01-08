@@ -1,7 +1,7 @@
 Ce logiciel a été développé pour le ministère de de l’éducation de la République du Sealand (SRYEM), afin d’améliorer l’enseignement 
 secondaire à l’école en créant un outil d’évaluation des élèves à fournir aux enseignements pour faciliter la gestion et la préparation de tests et examens en ligne.
 
-## Grâce à ce logiciel, il est possible de : 
+## Fonctionnalités du logiciel : 
 * créer un fichier Vcard contenant les coordonnées de contact d'un professeur 
   > commande : create_Vcard, il faut ensuite rentrer les informations de contact du professeur
 
