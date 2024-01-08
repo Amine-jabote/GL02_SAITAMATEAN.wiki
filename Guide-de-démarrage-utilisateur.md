@@ -9,10 +9,10 @@ secondaire à l’école en créant un outil d’évaluation des élèves à fou
   > commande : create_exam <nom de l'examen>
  
 * choisir des questions parmi une large sélection dans la banque de questions
-  > commande : selectQuestion <\id de la question>
+  > commande : selectQuestion < id de la question>
 
 * rechercher, d’afficher et de sélectionner des questions
-  > commande : search_question <id de la question>
+  > commande : search_question < id de la question>
 
 * faire des examens simulés, avec des rapports d’examen à la fin
   >commande : simulate <nom de l'examen>
